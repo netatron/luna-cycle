@@ -1,0 +1,17 @@
+{
+  "name": "Cycle Seasons",
+  "short_name": "Seasons",
+  "description": "Rytuał. Wellbeing. Self-care. Odkryj swój wewnętrzny rytm.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F6F1",
+  "theme_color": "#6B3A42",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

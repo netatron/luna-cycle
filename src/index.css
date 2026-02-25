@@ -1,0 +1,397 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cycle Seasons Design System - Ritual, Wellbeing, Self-Care */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap');
+
+@layer base {
+  :root {
+    /* Light Mode - Warm Earthy Elegance */
+    /* Tło: Vanilla Cream */
+    --background: 48 50% 96%;
+    /* Główny tekst: Deep Moss */
+    --foreground: 75 20% 20%;
+
+    --card: 48 45% 94%;
+    --card-foreground: 75 20% 20%;
+
+    --popover: 48 50% 96%;
+    --popover-foreground: 75 20% 20%;
+
+    /* Burgundy Wine - Primary */
+    --primary: 350 50% 32%;
+    --primary-foreground: 48 50% 96%;
+
+    /* Pale Rosette - Secondary */
+    --secondary: 350 35% 88%;
+    --secondary-foreground: 350 50% 28%;
+
+    /* Warm Vanilla Muted */
+    --muted: 48 35% 92%;
+    /* Tekst opisowy: Moss */
+    --muted-foreground: 75 15% 40%;
+
+    /* Sage Olive Accent */
+    --accent: 75 30% 45%;
+    --accent-foreground: 48 50% 96%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 48 50% 96%;
+
+    --border: 48 25% 88%;
+    --input: 48 25% 88%;
+    --ring: 350 50% 32%;
+
+    --radius: 1rem;
+
+    /* Phase Colors - Seasons */
+    /* ZIMA: Deep Burgundy/Moss */
+    --phase-rest: 350 35% 30%;
+    /* WIOSNA: Sage Green */
+    --phase-emergence: 75 35% 55%;
+    /* LATO: Coral Siesta */
+    --phase-expression: 6 65% 65%;
+    /* JESIEŃ: Dusty Rose */
+    --phase-integration: 350 30% 70%;
+
+    /* Keep legacy names for compatibility */
+    --phase-bloom: 75 35% 55%;
+    --phase-abundance: 6 65% 65%;
+
+    /* Transition - subtle blend */
+    --transition: 48 40% 75%;
+
+    /* Gold accent for ritual elements */
+    --gold: 42 75% 50%;
+    --gold-muted: 42 50% 70%;
+
+    /* Earthy gradients */
+    --gradient-ritual: linear-gradient(135deg, hsl(350 50% 32%) 0%, hsl(350 35% 45%) 50%, hsl(42 75% 50%) 100%);
+    --gradient-seasons: linear-gradient(135deg, hsl(75 30% 45%) 0%, hsl(48 50% 75%) 50%, hsl(350 35% 70%) 100%);
+    --gradient-earth: linear-gradient(180deg, hsl(48 50% 96%) 0%, hsl(48 45% 90%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(75 20% 20% / 0.08);
+    --shadow-glow: 0 0 30px hsl(42 75% 50% / 0.15);
+
+    --sidebar-background: 48 45% 94%;
+    --sidebar-foreground: 75 20% 20%;
+    --sidebar-primary: 350 50% 32%;
+    --sidebar-primary-foreground: 48 50% 96%;
+    --sidebar-accent: 75 30% 92%;
+    --sidebar-accent-foreground: 75 30% 35%;
+    --sidebar-border: 48 25% 88%;
+    --sidebar-ring: 350 50% 32%;
+  }
+
+  .dark {
+    /* Dark Mode - Deep Forest Night */
+    /* Tło: Deep Moss */
+    --background: 75 25% 8%;
+    /* Główny tekst: Vanilla Cream */
+    --foreground: 48 45% 93%;
+
+    --card: 75 20% 12%;
+    --card-foreground: 48 45% 93%;
+
+    --popover: 75 20% 12%;
+    --popover-foreground: 48 45% 93%;
+
+    /* Burgundy Wine */
+    --primary: 350 45% 42%;
+    --primary-foreground: 48 45% 93%;
+
+    /* Dusty Rose */
+    --secondary: 350 30% 70%;
+    --secondary-foreground: 350 45% 25%;
+
+    /* Muted Moss */
+    --muted: 75 15% 15%;
+    --muted-foreground: 48 30% 70%;
+
+    /* Sage Olive Accent */
+    --accent: 75 35% 50%;
+    --accent-foreground: 48 45% 93%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 48 45% 93%;
+
+    --border: 75 15% 18%;
+    --input: 75 15% 18%;
+    --ring: 350 45% 42%;
+
+    /* Phase Colors - Seasons (Dark Mode) */
+    --phase-rest: 350 30% 40%;
+    --phase-emergence: 75 30% 50%;
+    --phase-expression: 6 55% 60%;
+    --phase-integration: 350 25% 60%;
+
+    --phase-bloom: 75 30% 50%;
+    --phase-abundance: 6 55% 60%;
+
+    --transition: 48 35% 55%;
+
+    --gold: 42 70% 55%;
+    --gold-muted: 42 45% 50%;
+
+    --gradient-ritual: linear-gradient(135deg, hsl(350 45% 42%) 0%, hsl(350 35% 50%) 50%, hsl(42 70% 55%) 100%);
+    --gradient-seasons: linear-gradient(135deg, hsl(75 35% 50%) 0%, hsl(48 45% 60%) 50%, hsl(350 30% 55%) 100%);
+    --gradient-earth: linear-gradient(180deg, hsl(75 25% 8%) 0%, hsl(75 20% 12%) 100%);
+
+    --sidebar-background: 75 20% 10%;
+    --sidebar-foreground: 48 45% 93%;
+    --sidebar-primary: 350 45% 42%;
+    --sidebar-primary-foreground: 48 45% 93%;
+    --sidebar-accent: 75 15% 15%;
+    --sidebar-accent-foreground: 48 45% 93%;
+    --sidebar-border: 75 15% 18%;
+    --sidebar-ring: 350 45% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .font-body {
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  .text-gradient-ritual {
+    background: var(--gradient-ritual);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-seasons {
+    background: var(--gradient-seasons);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Legacy support */
+  .text-gradient-sacred {
+    background: var(--gradient-ritual);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-ritual {
+    background: var(--gradient-ritual);
+  }
+
+  .bg-gradient-sacred {
+    background: var(--gradient-ritual);
+  }
+
+  .bg-gradient-seasons {
+    background: var(--gradient-seasons);
+  }
+
+  .bg-gradient-earth {
+    background: var(--gradient-earth);
+  }
+
+  .bg-gradient-moon {
+    background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--secondary)) 100%);
+  }
+
+  .bg-gold {
+    background-color: hsl(var(--gold));
+  }
+
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  .shadow-ritual {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-sacred {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Phase-specific backgrounds */
+  .bg-phase-rest {
+    background-color: hsl(var(--phase-rest));
+  }
+
+  .bg-phase-bloom {
+    background-color: hsl(var(--phase-bloom));
+  }
+
+  .bg-phase-abundance {
+    background-color: hsl(var(--phase-abundance));
+  }
+
+  .bg-phase-integration {
+    background-color: hsl(var(--phase-integration));
+  }
+
+  .text-phase-rest {
+    color: hsl(var(--phase-rest));
+  }
+
+  .text-phase-bloom {
+    color: hsl(var(--phase-bloom));
+  }
+
+  .text-phase-abundance {
+    color: hsl(var(--phase-abundance));
+  }
+
+  .text-phase-integration {
+    color: hsl(var(--phase-integration));
+  }
+
+  /* Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  @keyframes breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+  }
+
+  @keyframes ritual-glow {
+    0%, 100% { box-shadow: 0 0 20px hsl(var(--gold) / 0.2); }
+    50% { box-shadow: 0 0 35px hsl(var(--gold) / 0.35); }
+  }
+
+  @keyframes fade-in-up {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* Watercolor drift animations - subtle, organic movement */
+  @keyframes watercolor-drift-1 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(8px, -5px) scale(1.02); }
+    66% { transform: translate(-5px, 8px) scale(0.98); }
+  }
+
+  @keyframes watercolor-drift-2 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    40% { transform: translate(-10px, 6px) scale(1.01); }
+    70% { transform: translate(6px, -8px) scale(0.99); }
+  }
+
+  @keyframes watercolor-drift-3 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    25% { transform: translate(5px, 10px) scale(1.015); }
+    75% { transform: translate(-8px, -5px) scale(0.985); }
+  }
+
+  @keyframes watercolor-drift-4 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(-6px, -10px) scale(1.02); }
+  }
+
+  @keyframes watercolor-drift-5 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    35% { transform: translate(10px, 5px) scale(0.98); }
+    65% { transform: translate(-5px, -8px) scale(1.01); }
+  }
+
+  @keyframes watercolor-drift-6 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    45% { transform: translate(-8px, 8px) scale(1.015); }
+    80% { transform: translate(5px, -5px) scale(0.99); }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 3s ease-in-out infinite;
+  }
+
+  .animate-breathe {
+    animation: breathe 5s ease-in-out infinite;
+  }
+
+  .animate-ritual-glow {
+    animation: ritual-glow 4s ease-in-out infinite;
+  }
+
+  .animate-moon-glow {
+    animation: ritual-glow 4s ease-in-out infinite;
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 0.6s ease-out forwards;
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 60s linear infinite;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--accent) / 0.4);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--accent) / 0.6);
+}
+
+/* Safe area for mobile */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}

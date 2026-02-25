@@ -1,0 +1,10 @@
+project_id = "klzgrvwjgkdzjmjxqicg"
+
+[functions.generate-reflection]
+verify_jwt = false
+
+[functions.ai-companion]
+verify_jwt = false
+
+[functions.monthly-letter]
+verify_jwt = false
